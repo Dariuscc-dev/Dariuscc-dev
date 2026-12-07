@@ -46,7 +46,7 @@ I learn best visually and need to understand *why* something works before I use 
 | **[Customer Churn Analysis - Databel](https://github.com/Dariuscc-dev/Customer-Churn-Analysis---Databel-Telecom)** | Power BI dashboard that analyzes customer churn at a telecom company and identifies the main drivers behind it, to support retention decisions. | Power BI, DAX, Data Modeling, SQL |
 | **[Python Space Data Journey](https://github.com/Dariuscc-dev/python-space-data-journey)** | Learning Python through projects with space, aviation and engineering data. | Python, SQL, Data Analysis |
 | **[Azure Architecture](https://github.com/Dariuscc-dev/azure-az900-architecture-project) & [Zero Trust](https://github.com/Dariuscc-dev/microsoft-sc900-zero-trust-blueprint)** | Cloud infrastructure designs (based on AZ-900) and a Zero Trust security model (based on SC-900). | Azure, Cybersecurity, Networking |
-| **[1st Year FP DAW](https://github.com/Dariuscc-dev/1st_FP_DAW_YEAR)** | My notes, exercises and projects from the first year of DAW: Java, databases, HTML/CSS/XML, computer systems and development environments. | Java, SQL, HTML/CSS, XML, Git |
+| **[1st Year FP DAW](https://github.com/Dariuscc-dev/1st_FP_DAW_YEAR)** | My notes, exercises and projects from the first year of DAW: Java, databases, HTML/CSS/XML, computer systems and development environments. | Java, SQL, HTML/CSS, JavaScript, XML, Git, Maven |
 
 ---
 
@@ -55,9 +55,11 @@ I learn best visually and need to understand *why* something works before I use 
 | Area | Technologies |
 |---|---|
 | **Data & BI** | Power BI (PL-300), Python, SQL, DAX, Microsoft Fabric, Tableau, Excel |
-| **Cloud & DevOps** | Azure (AZ-900, SC-900), Git, GitHub Actions, Docker, CI/CD, Linux/Bash |
-| **Web & Programming** | Java, HTML, CSS, JavaScript, Node.js, HTTP/HTTPS, SSL/TLS, REST APIs |
-| **Business** | FinOps, ROI analysis, quantitative modeling, AI tools (Claude, Gemini) |
+| **Cloud & DevOps** | Azure (AZ-900, SC-900), Git, GitHub Actions, Docker, CI/CD, Maven, Gradle, Ant, Linux/Bash, PowerShell, VirtualBox |
+| **Web & Programming** | Java (OOP), HTML5, CSS3, JavaScript (DOM), JSON, XML/DTD, Node.js, HTTP/HTTPS, SSL/TLS, REST APIs |
+| **Databases** | SQL, MySQL, E/R modeling, normalization (1NF-BCNF) |
+| **AI tools** | Claude Code, GitHub Copilot Chat, Claude, Gemini, NotebookLM, prompt engineering |
+| **Business** | FinOps, ROI analysis, quantitative modeling |
 
 ---
 
