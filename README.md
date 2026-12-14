@@ -58,7 +58,7 @@ I learn best visually and need to understand *why* something works before I use 
 | **Cloud & DevOps** | Azure (AZ-900, SC-900), Git, GitHub Actions, Docker, CI/CD, Maven, Gradle, Ant, Linux/Bash, PowerShell, VirtualBox |
 | **Web & Programming** | Java (OOP), HTML5, CSS3, JavaScript (DOM), JSON, XML/DTD, Node.js, HTTP/HTTPS, SSL/TLS, REST APIs |
 | **Databases** | SQL, MySQL, E/R modeling, normalization (1NF-BCNF) |
-| **AI tools** | Claude Code, GitHub Copilot Chat, Claude, Gemini, NotebookLM, prompt engineering |
+| **AI tools** | Claude Code, Google Antigravity, GitHub Copilot Chat, Claude, Gemini, NotebookLM, prompt engineering |
 | **Business** | FinOps, ROI analysis, quantitative modeling |
 
 ---
