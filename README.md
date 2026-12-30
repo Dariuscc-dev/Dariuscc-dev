@@ -31,7 +31,7 @@ I'm 22 and based in Málaga, Spain. I have a BSc in Marketing & Market Research 
 - **Year 2:** second year of FP DAW, combined with a university specialization in AI & Machine Learning
 - **Years 3 to 4.5:** degree in Computer Engineering
 
-I work as a recruitment consultant at QGROUP, placing software engineers and IT professionals in the Dutch tech market. That job means talking every day with developers and hiring managers about stacks, architectures and what a team actually needs. My own focus is moving towards **Data Engineering, Cloud and Applied AI**.
+I work as a recruitment consultant at QGROUP, placing software engineers and IT professionals in the Dutch tech market. That job means talking every day with developers and hiring managers about stacks, architectures and what a team actually needs. Besides that, I help bring AI into the whole company, report to the CEO almost every week and take part in internal technical side projects, helping with front end and back end when needed. My own focus is moving towards **Data Engineering, Cloud and Applied AI**.
 
 I learn best visually and need to understand *why* something works before I use it. That's why my repositories are full of notes that break concepts down from the basics. The goal is to use what I learn to build systems that solve real operational problems.
 
@@ -75,6 +75,14 @@ Where I'm heading: a hybrid profile between data engineering and cloud architect
   - ✅ **AZ-900** (Azure Fundamentals)
   - ✅ **SC-900** (Security, Compliance, and Identity Fundamentals)
   - 🔜 **DP-700** (Fabric Data Engineer), **AZ-104** (Azure Administrator) and **AZ-305** (Azure Solutions Architect)
+
+---
+
+## Events & Talks
+
+- **Ágora UTAMED (2026 - Present):** talks my university organizes with leading figures in science and technology, with guests like Carlos García-Galán, the Spanish engineer who leads NASA's Moon Base program
+- **La Biznaga (Nov 2026):** Google event on technology trends, innovation and the developer community
+- **Talent Land (2025, 2026):** keynotes and workshops on robotics, AR, AI, aerospace engineering and physics (with speakers like Javier Santaolalla)
 
 ---
 
