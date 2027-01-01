@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Darius 👋</h1>
 
 <p align="center">
-  <strong>Tech Recruitment Consultant · Aspiring Data & Cloud Engineer</strong>
+  <strong>Consultant · Aspiring Data & Cloud Engineer</strong>
 </p>
 
 <p align="center">
