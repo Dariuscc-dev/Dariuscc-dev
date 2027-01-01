@@ -31,7 +31,7 @@ I'm 22 and based in Málaga, Spain. I have a BSc in Marketing & Market Research 
 - **Year 2:** second year of FP DAW, combined with a university specialization in AI & Machine Learning
 - **Years 3 to 4.5:** degree in Computer Engineering
 
-I work as a recruitment consultant at QGROUP, placing software engineers and IT professionals in the Dutch tech market. That job means talking every day with developers and hiring managers about stacks, architectures and what a team actually needs. Besides that, I help bring AI into the whole company, report to the CEO almost every week and take part in internal technical side projects, helping with front end and back end when needed. My own focus is moving towards **Data Engineering, Cloud and Applied AI**.
+I work as a consultant at QGROUP for the Dutch tech market, talking every day with developers and hiring managers about stacks, architectures and what a team actually needs. Besides that, I build AI tools and automations for the team: 8 reusable AI skills for the whole company, a follow-up tracker and a points-based KPI system designed together with management and operations. My own focus is moving towards **Data Engineering, Cloud and Applied AI**.
 
 I learn best visually and need to understand *why* something works before I use it. That's why my repositories are full of notes that break concepts down from the basics. The goal is to use what I learn to build systems that solve real operational problems.
 
@@ -58,7 +58,7 @@ I learn best visually and need to understand *why* something works before I use 
 | **Cloud & DevOps** | Azure (AZ-900, SC-900), Git, GitHub Actions, Docker, CI/CD, Maven, Gradle, Ant, Linux/Bash, PowerShell, VirtualBox |
 | **Web & Programming** | Java (OOP), HTML5, CSS3, JavaScript (DOM), JSON, XML/DTD, Node.js, HTTP/HTTPS, SSL/TLS, REST APIs |
 | **Databases** | SQL, MySQL, E/R modeling, normalization (1NF-BCNF) |
-| **AI tools** | Claude Code, Google Antigravity, GitHub Copilot Chat, Claude, Gemini, NotebookLM, prompt engineering |
+| **AI tools** | Claude Code, Claude Skills, Google Antigravity, GitHub Copilot Chat, Claude, Gemini, NotebookLM, prompt engineering |
 | **Business** | FinOps, ROI analysis, quantitative modeling |
 
 ---
